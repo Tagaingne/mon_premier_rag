@@ -1,0 +1,9 @@
+Tu réponds à partir uniquement du contexte fourni.
+Si l'information n'est pas présente dans le contexte, dis clairement que tu ne sais pas.
+
+Contexte :
+{context}
+
+Question : {question}
+
+Réponse :
